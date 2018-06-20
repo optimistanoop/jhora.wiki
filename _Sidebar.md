@@ -1,1 +1,1 @@
-## Welcome to jhora _Sidebar
+## Welcome to jhora
